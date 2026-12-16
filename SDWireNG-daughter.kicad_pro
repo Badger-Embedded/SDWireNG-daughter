@@ -60,13 +60,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.4,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.127,
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_spoke_width": 0.4
         }
       },
       "diff_pair_dimensions": [
@@ -106,7 +106,7 @@
           ""
         ],
         [
-          "solder_mask_bridge|130550000|91100000|30452860-6ce8-4612-8bd3-720974396a4d|07f5bb69-7485-456c-8cb6-8265ba504558",
+          "solder_mask_bridge|130550000|90900000|07f5bb69-7485-456c-8cb6-8265ba504558|30452860-6ce8-4612-8bd3-720974396a4d",
           ""
         ],
         [
@@ -142,7 +142,7 @@
           ""
         ],
         [
-          "solder_mask_bridge|130550000|96100000|84c74578-7d37-4cef-9968-2445596d0140|1c1645ff-fb23-4d04-9d9f-4b959c470ec2",
+          "solder_mask_bridge|130550000|95900000|1c1645ff-fb23-4d04-9d9f-4b959c470ec2|84c74578-7d37-4cef-9968-2445596d0140",
           ""
         ]
       ],
@@ -896,7 +896,14 @@
       "SDWireNG-daughter"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "KOBEE_GLOBAL_COMPANY_NAME": "",
+    "KOBEE_GLOBAL_COMPANY_WEBSITE": "",
+    "KOBEE_PROJECT_BOARD_NAME": "SDWireNG - Daughter Board",
+    "KOBEE_PROJECT_PCB_PART_NUMBER": "",
+    "KOBEE_PROJECT_PROJECT_NAME": "SDWireNG - Daughter Board",
+    "KOBEE_PROJECT_PROJECT_NUMBER": ""
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

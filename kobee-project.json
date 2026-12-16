@@ -1,0 +1,33 @@
+{
+  "active_revision_id": null,
+  "excluded_reusable_field_ids": [],
+  "last_synced_at": "2026-12-16T15:55:33Z",
+  "local_project_fields": [],
+  "local_revision_fields": [],
+  "managed_variable_names": [
+    "KOBEE_GLOBAL_COMPANY_NAME",
+    "KOBEE_GLOBAL_COMPANY_WEBSITE",
+    "KOBEE_PROJECT_BOARD_NAME",
+    "KOBEE_PROJECT_PCB_PART_NUMBER",
+    "KOBEE_PROJECT_PROJECT_NAME",
+    "KOBEE_PROJECT_PROJECT_NUMBER"
+  ],
+  "project_values": {
+    "default_board_name": "SDWireNG - Daughter Board",
+    "default_pcb_part_number": "",
+    "default_project_name": "SDWireNG - Daughter Board",
+    "default_project_number": ""
+  },
+  "revision_draft": {
+    "default_approved_by": "",
+    "default_change_summary": "",
+    "default_hardware_version": "",
+    "default_issue_date": "2026-12-16",
+    "default_issued_by": "",
+    "default_revision": "A",
+    "default_status": "Prototype"
+  },
+  "revisions": [],
+  "schema_version": 1,
+  "sync_pending": false
+}
