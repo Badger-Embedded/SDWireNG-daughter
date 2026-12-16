@@ -1,0 +1,15 @@
+(version 1)
+
+# J1 (FH34SRJ-22S-0.5SH) has 0.5 mm pitch with 0.3 mm pads, leaving 0.2 mm between pads.
+# The net class widths and clearances (up to 0.66 mm on SD_CLK) cannot fit there,
+# so tracks neck down while they are inside the J1 courtyard.
+
+(rule "J1 neck-down width"
+    (condition "A.Type == 'Track' && A.intersectsCourtyard('J1')")
+    (constraint track_width (min 0.15mm) (opt 0.2mm) (max 0.3mm))
+)
+
+(rule "J1 neck-down clearance"
+    (condition "A.intersectsCourtyard('J1') && B.intersectsCourtyard('J1')")
+    (constraint clearance (min 0.15mm))
+)

@@ -115,7 +115,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -156,7 +155,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "0b889767-0416-4b9b-816f-534ef1975249")
-		(at 137.6 97.3 90)
+		(at 135.3 97.3 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R1"
@@ -308,7 +307,7 @@
 	(footprint "SDMediaSOM:HRS_FH34SRJ-22S-0.5SH_50_"
 		(layer "F.Cu")
 		(uuid "72aaf37f-0980-40c1-8119-81339c7a40ea")
-		(at 134.65 91.5 90)
+		(at 132.2 91.5 90)
 		(property "Reference" "J1"
 			(at -4.468 -2.7564 90)
 			(layer "F.SilkS")
@@ -1073,7 +1072,7 @@
 	(footprint "footprints:HRO_K3-1410S"
 		(layer "B.Cu")
 		(uuid "3ea57384-646f-4973-a643-91ad65a0d40d")
-		(at 139.7 87.2)
+		(at 137.2 86.2)
 		(descr "HRO K3-1410S SP4T slide switch, 4 positions, SMD, 1.5mm pitch, knob on +Y side. Common is pins 3+4; positions A/B/C/D connect common to pins 1/2/5/6. See docs/K3-1410S.pdf")
 		(tags "switch slide SP4T 4-position HRO K3-1410S")
 		(property "Reference" "SW1"
@@ -1318,7 +1317,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "5c663474-aab1-4a54-923c-85fe50d251d7")
-		(at 137.69 92.3 -90)
+		(at 135.5 92.3 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
@@ -1477,7 +1476,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "60ec4359-6324-4376-867d-076b8993522f")
-		(at 141.2 92.2 -90)
+		(at 139.01 92.2 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
@@ -1636,7 +1635,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "6edad641-d1bf-47e0-a809-7c095a87c7cd")
-		(at 142.4 92.2 -90)
+		(at 140.21 92.2 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
@@ -2199,11 +2198,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "90c68d91-6fa4-440a-a49c-033e1fbbc126")
-		(at 143.7 92.2 -90)
+		(at 137.3 92.2)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0 1.16 90)
+			(at 0 1.16 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "a8a15fce-42b6-44fe-8f0a-6cdac132deef")
@@ -2216,7 +2215,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 -1.16 90)
+			(at 0 -1.16 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "43bfb006-e53d-4188-9163-fa0613c63d48")
@@ -2229,7 +2228,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "259e429d-77b1-46bf-a45f-d47ed767ea90")
@@ -2241,7 +2240,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "afcb0696-50af-46a8-8bc9-be91aa4d1bf4")
@@ -2253,7 +2252,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "065bed7f-0fc9-4b17-9f78-5660d4927652")
@@ -2266,7 +2265,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -2314,7 +2313,7 @@
 			(uuid "0927a229-d8f4-4a84-93fa-ec2b99317c7a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "8aff18da-204b-4a65-a554-d74dabbbfdc5")
 			(effects
@@ -2326,7 +2325,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 270)
+			(at -0.48 0)
 			(size 0.56 0.62)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -2335,7 +2334,7 @@
 			(uuid "b0b5fc7e-300e-4edc-ba7b-0d1450f5bcab")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 270)
+			(at 0.48 0)
 			(size 0.56 0.62)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -2357,8 +2356,8 @@
 		)
 	)
 	(gr_line
-		(start 132.6 85)
-		(end 132.6 84.7)
+		(start 130 85)
+		(end 130 84.7)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2367,8 +2366,8 @@
 		(uuid "a10d6656-fa44-433a-b606-69d3b9379c46")
 	)
 	(gr_line
-		(start 132.6 85)
-		(end 132.6 98.3)
+		(start 130 85)
+		(end 130 98.3)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2378,7 +2377,7 @@
 	)
 	(gr_curve
 		(pts
-			(xy 133.6 84) (xy 132.6 84) (xy 132.6 84.7) (xy 132.6 84.7)
+			(xy 131 84) (xy 130 84) (xy 130 84.7) (xy 130 84.7)
 		)
 		(stroke
 			(width 0.05)
@@ -2388,7 +2387,7 @@
 		(uuid "306adec3-de73-4db3-8c5c-a9ea1b8b6aa8")
 	)
 	(gr_line
-		(start 133.6 84)
+		(start 131 84)
 		(end 143.6 84)
 		(stroke
 			(width 0.05)
@@ -2399,7 +2398,7 @@
 	)
 	(gr_curve
 		(pts
-			(xy 133.6 99) (xy 132.6 99) (xy 132.6 98.3) (xy 132.6 98.3)
+			(xy 131 99) (xy 130 99) (xy 130 98.3) (xy 130 98.3)
 		)
 		(stroke
 			(width 0.05)
@@ -2409,7 +2408,7 @@
 		(uuid "48ca8bbb-1119-43a7-8b8f-326155245872")
 	)
 	(gr_line
-		(start 133.6 99)
+		(start 131 99)
 		(end 143.6 99)
 		(stroke
 			(width 0.05)
@@ -2439,6 +2438,30 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "5f22dae2-84da-4459-b3b0-20c9aa1b3a5a")
+	)
+	(segment
+		(start 141.5 88.3)
+		(end 140.95 87.75)
+		(width 0.330454)
+		(layer "F.Cu")
+		(net "DUT_D2")
+		(uuid "c890f278-41c9-4454-b121-f95ab957827b")
+	)
+	(segment
+		(start 140.95 87.75)
+		(end 130.95 87.75)
+		(width 0.330454)
+		(layer "F.Cu")
+		(net "DUT_D2")
+		(uuid "e8b095e1-ed3c-4f29-ae23-b7d321289a84")
+	)
+	(segment
+		(start 159.05 88.3)
+		(end 141.5 88.3)
+		(width 0.330454)
+		(layer "F.Cu")
+		(net "DUT_D2")
+		(uuid "f19bdd30-e580-4151-9bbb-bac93200542c")
 	)
 	(embedded_fonts no)
 )
