@@ -28,7 +28,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|850900|1257300|92ff21b7-1c03-4ec1-bd9c-059f4a8326d3|00000000-0000-0000-0000-000000000000|/9a47ffb0-0521-45ef-85ff-23469f733cad|/9a47ffb0-0521-45ef-85ff-23469f733cad|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -637,7 +642,7 @@
         "uuid": "9a47ffb0-0521-45ef-85ff-23469f733cad"
       }
     ],
-    "used_designators": "#PWR1-16,C11,J1,R1-4,SW1,U1",
+    "used_designators": "#FLG1,#PWR1-16,C11,J1,R1-4,SW1,U1",
     "variants": []
   },
   "sheets": [
