@@ -69,8 +69,83 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "solder_mask_bridge|130550000|86400000|fed2af78-d6d1-44ed-858d-49cb1ac5b425|b940ba01-4bcd-4645-a678-b6a176fa8958",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|87400000|06355d2f-36c1-41ff-8602-301a5928a01a|64207cce-dd42-4ff0-9c22-f9b18e9204c1",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|87900000|64207cce-dd42-4ff0-9c22-f9b18e9204c1|51d1bb50-246b-4c8f-803d-479745e23384",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|88400000|51d1bb50-246b-4c8f-803d-479745e23384|c85b42c0-80c7-4b1d-9486-fb16694461f7",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|88900000|c85b42c0-80c7-4b1d-9486-fb16694461f7|7629a540-fb88-48f0-801d-2844218e5877",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|89400000|7629a540-fb88-48f0-801d-2844218e5877|28567e1a-b253-46c8-9480-a2e90264dc51",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|89900000|28567e1a-b253-46c8-9480-a2e90264dc51|34e4673f-3532-46b5-a11f-a0b035f0d4a3",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|91100000|30452860-6ce8-4612-8bd3-720974396a4d|07f5bb69-7485-456c-8cb6-8265ba504558",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|91400000|30452860-6ce8-4612-8bd3-720974396a4d|c1a11676-b61c-4782-8081-061b88e07ee1",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|92400000|6e7bd3d5-33aa-4c33-8187-be008960873e|a9f58512-a945-4b6d-9ee8-8d7f1463e881",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|92900000|a9f58512-a945-4b6d-9ee8-8d7f1463e881|2490102d-2f11-4cf6-b4d0-d5561fa9b5d0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|93400000|2490102d-2f11-4cf6-b4d0-d5561fa9b5d0|e515b371-454e-41f8-8001-f2b6c0d1ed63",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|93900000|e515b371-454e-41f8-8001-f2b6c0d1ed63|e3481901-7da8-43fd-bb28-ce5b97c3e151",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|94400000|e3481901-7da8-43fd-bb28-ce5b97c3e151|61eecafe-6dee-4144-a04f-c8c5f0ce2fa4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|94900000|61eecafe-6dee-4144-a04f-c8c5f0ce2fa4|8da0f81e-f156-4c0e-a545-33a627ab8b2c",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|95400000|8da0f81e-f156-4c0e-a545-33a627ab8b2c|1c1645ff-fb23-4d04-9d9f-4b959c470ec2",
+          ""
+        ],
+        [
+          "solder_mask_bridge|130550000|96100000|84c74578-7d37-4cef-9968-2445596d0140|1c1645ff-fb23-4d04-9d9f-4b959c470ec2",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -154,7 +229,7 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.127,
-        "min_via_annular_width": 0.15,
+        "min_via_annular_width": 0.05,
         "min_via_diameter": 0.4,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -206,7 +281,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +310,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -517,8 +599,8 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.4,
         "tuning_profile": "",
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.45,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -535,8 +617,8 @@
         "schematic_color": "rgba(224, 0, 0, 0.400)",
         "track_width": 0.4,
         "tuning_profile": "",
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "via_diameter": 0.45,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
