@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SDMediaSOM") (type "KiCad") (uri "/home/talha/projects/SDMediaSOM/SDMediaSOM.kicad_sym") (options "") (descr ""))
+)
