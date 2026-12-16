@@ -13,3 +13,13 @@
     (condition "A.intersectsCourtyard('J1') && B.intersectsCourtyard('J1')")
     (constraint clearance (min 0.15mm))
 )
+
+# U1 (PCB-SD) card fingers have 1.1 mm pitch with 0.8 mm pads, leaving 0.3 mm between pads.
+# SD_CLK (0.66 mm), SD_DATA (0.33 mm) and Default (0.4 mm) clearances cannot fit there.
+# Only U1 pads are relaxed: the footprint has no courtyard, and tracks at net class
+# width already clear the neighbouring fingers.
+
+(rule "U1 finger clearance"
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('U1')")
+    (constraint clearance (min 0.25mm))
+)
